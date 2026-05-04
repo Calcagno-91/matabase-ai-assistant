@@ -1,0 +1,26 @@
+{
+  "name": "Metabase Assistant",
+  "short_name": "MB Assistant",
+  "description": "AI-powered assistant for Metabase dashboard creation",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#509ee3",
+  "icons": [
+    {
+      "src": "/icon16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon48.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon128.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    }
+  ]
+}
